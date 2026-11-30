@@ -14,3 +14,6 @@ Run it:
 ```sh
 python3 main.py
 ```
+
+---
+Built with [make.fun](https://make.fun/?ref=sqj6a0rx)
